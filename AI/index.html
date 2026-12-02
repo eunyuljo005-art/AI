@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <!-- 기기 화면 크기에 맞춰 비율 자동 조절 -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>My Custom AI</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://js.puter.com/v2/"></script>
+</head>
+<body>
+
+  <div class="chat-container">
+    <header class="chat-header">
+      <div class="status-dot"></div>
+      <h2>My Custom AI</h2>
+    </header>
+    
+    <div class="chat-box" id="chatBox">
+      <div class="message ai-message">안녕하세요😊 무엇을 도와드릴까요?</div>
+    </div>
+    
+    <div class="input-area">
+      <input type="text" id="userInput" placeholder="질문을 입력하세요..." autocomplete="off">
+      <button id="sendBtn">전송</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
